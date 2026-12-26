@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/AuroraDesk/wallscape-releases/releases/tag/v3.0.5",
-    "macos_url":  "https://github.com/AuroraDesk/wallscape-releases/releases/download/v3.0.5/WallScape_3.0.5_universal.dmg",
-    "version":  "3.0.5",
-    "notes":  "WallScape 3.0.5 (Tauri, macOS universal): трей/⌘Q, экран блокировки, Steam Workshop без Steam, поддержка"
+    "download_url":  "https://github.com/AuroraDesk/wallscape-releases/releases/tag/v3.0.6",
+    "macos_url":  "https://github.com/AuroraDesk/wallscape-releases/releases/download/v3.0.6/WallScape_3.0.6_universal.dmg",
+    "version":  "3.0.6",
+    "notes":  "WallScape 3.0.6 (Tauri, macOS universal): исправлено скачивание Steam Workshop (ugcid), ключ не показывается в ошибках, проверка Scene"
 }
